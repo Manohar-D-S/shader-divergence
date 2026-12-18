@@ -1,0 +1,76 @@
+{
+ "population": {
+  "total": 56,
+  "llm": 26,
+  "human": 30
+ },
+ "arm_a": {
+  "valid": 56,
+  "diverged": 43,
+  "compile_mismatch": 0,
+  "all_failed": 0,
+  "nondeterministic": 0
+ },
+ "arm_b": {
+  "valid": 56,
+  "diverged": 44,
+  "compile_mismatch": 0,
+  "all_failed": 0,
+  "nondeterministic": 0
+ },
+ "arm_c": {
+  "valid": 56,
+  "diverged": 38,
+  "compile_mismatch": 0,
+  "all_failed": 0,
+  "nondeterministic": 0
+ },
+ "primary_a_vs_c_all": {
+  "n_paired": 56,
+  "rate_x": 0.767857,
+  "rate_y": 0.678571,
+  "b_fixed": 5,
+  "c_broken": 0,
+  "mcnemar_p": 0.0625
+ },
+ "secondary_a_vs_b_all": {
+  "n_paired": 56,
+  "rate_x": 0.767857,
+  "rate_y": 0.785714,
+  "b_fixed": 0,
+  "c_broken": 1,
+  "mcnemar_p": 1.0
+ },
+ "primary_a_vs_c_llm": {
+  "n_paired": 26,
+  "rate_x": 0.961538,
+  "rate_y": 0.846154,
+  "b_fixed": 3,
+  "c_broken": 0,
+  "mcnemar_p": 0.25
+ },
+ "secondary_a_vs_b_llm": {
+  "n_paired": 26,
+  "rate_x": 0.961538,
+  "rate_y": 0.961538,
+  "b_fixed": 0,
+  "c_broken": 0,
+  "mcnemar_p": 1.0
+ },
+ "primary_a_vs_c_human": {
+  "n_paired": 30,
+  "rate_x": 0.6,
+  "rate_y": 0.533333,
+  "b_fixed": 2,
+  "c_broken": 0,
+  "mcnemar_p": 0.5
+ },
+ "secondary_a_vs_b_human": {
+  "n_paired": 30,
+  "rate_x": 0.6,
+  "rate_y": 0.633333,
+  "b_fixed": 0,
+  "c_broken": 1,
+  "mcnemar_p": 1.0
+ }
+}

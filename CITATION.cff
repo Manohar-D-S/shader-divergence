@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+title: "Silent Divergence: code and data for measuring cross-renderer output differences in LLM-generated GLSL shaders"
+type: software
+authors:
+  - family-names: "D S"
+    given-names: "Manohar"
+    affiliation: "R. V. College of Engineering, Bengaluru, India"
+  - family-names: "T"
+    given-names: "Manoj"
+    affiliation: "R. V. College of Engineering, Bengaluru, India"
+  - family-names: "Choudhari"
+    given-names: "Mohammed Muzammil"
+    affiliation: "R. V. College of Engineering, Bengaluru, India"
+  - family-names: "S"
+    given-names: "Manjunath"
+    affiliation: "R. V. College of Engineering, Bengaluru, India"
+  - family-names: "M S"
+    given-names: "Srividya"
+    affiliation: "R. V. College of Engineering, Bengaluru, India"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+# repository-code: add the GitHub URL here once the repository exists
+keywords: [GLSL, shaders, large language models, differential testing, floating point, undefined behaviour]

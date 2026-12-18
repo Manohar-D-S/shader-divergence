@@ -1,0 +1,28 @@
+void mainImage( out vec4 fragColor, in vec2 fragCoord )
+{
+    // Normalized pixel coordinates (from 0 to 1)
+    vec2 uv = fragCoord/iResolution.xy;
+
+    // Time
+    float t = iTime;
+
+    // Frequency and amplitude
+    float freq = 10.0;
+    float amp = 0.5;
+
+    // Plasma color
+    vec3 col = vec3(
+        sin((uv.x + t) * freq) * amp,
+        sin((uv.y + t) * freq) * amp,
+        sin((uv.x + uv.y + t) * freq) * amp
+    );
+
+    // Interference pattern
+    float inter = sin((uv.x + uv.y + t) * freq) * 0.5 + 0.5;
+
+    // Final color
+    col = mix(col, vec3(1.0), inter);
+
+    // Output
+    fragColor = vec4(col, 1.0);
+}

@@ -1,0 +1,9 @@
+statistic,original_value,original_ci_lo,original_ci_hi,cluster_ci_lo,cluster_ci_hi,n_resamples
+a_llm_pooled_divergence_rate,0.154362,0.114094,0.194631,0.115505,0.194633,10000
+b_qwen2.5-coder_7b_divergence_rate,0.261745,0.194631,0.33557,0.194631,0.33557,10000
+b_llama3.1_8b_divergence_rate,0.04698,0.013423,0.087248,0.013423,0.087248,10000
+c_idiom_divergence_rate,0.961538,0.869565,1.0,0.866667,1.0,10000
+c_nonidiom_divergence_rate,0.077206,0.047273,0.110701,0.047794,0.109489,10000
+c_idiom_odds_ratio,298.809524,74.590357,939.580645,72.257386,925.0,10000
+d_flagged_minus_unflagged_rate_diff,-0.069877,-0.150698,0.015611,-0.147682,0.010542,10000
+e_linter_cv_auc,0.575156,0.497311,0.655206,0.500528,0.651306,1500

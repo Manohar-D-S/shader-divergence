@@ -1,0 +1,24 @@
+{
+ "population": 56,
+ "by_pair": {
+  "A|C-gpu": {
+   "n": 56,
+   "diverged": 40,
+   "rate": 0.714286
+  },
+  "A|C-sw": {
+   "n": 56,
+   "diverged": 42,
+   "rate": 0.75
+  },
+  "C-gpu|C-sw": {
+   "n": 56,
+   "diverged": 43,
+   "rate": 0.767857
+  }
+ },
+ "any_pair_rate": 0.767857,
+ "a_dropped_rate": 0.767857,
+ "fraction_of_divergence_remaining_without_A": 1.0,
+ "h4_claim_at_least_half_remains": true
+}

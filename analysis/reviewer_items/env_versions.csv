@@ -1,0 +1,19 @@
+item,value
+OS build,Windows-11-10.0.26300-SP0
+Windows version/build,10.0.26300 build 26300
+GPU(s) (Win32_VideoController Name),Intel(R) UHD Graphics; NVIDIA GeForce RTX 4050 Laptop GPU
+GPU driver version(s) (Win32_VideoController DriverVersion),32.0.101.6733; 32.0.15.8129
+nvidia-smi driver/name,"581.29, NVIDIA GeForce RTX 4050 Laptop GPU"
+Chrome version,159.0.8154.59
+Playwright (drives the Chromium/ANGLE path) version,1.65.2
+"ANGLE backend/version (chrome://gpu, WEBGL_debug_renderer_info)",TODO: requires live chrome://gpu or a WebGL context read -- not available from a headless/batch script; capture manually
+"Native GL_VERSION/GL_RENDERER/GLSL version (renderer A, Intel)",3.3.0 - Build 32.0.101.6733 / Intel(R) UHD Graphics / GLSL 3.30
+SwiftShader version,TODO: not exposed as a package version; read from the ANGLE/Chromium build info (chrome://gpu) on the machine that rendered C-sw
+Ollama version,ollama version is 0.34.0
+Model names/quantisation,qwen2.5-coder:7b: quantization Q4_K_M; llama3.1:8b: quantization Q4_K_M -- digests not captured at generation time (TODO: add `ollama show <model> --modelfile` digest to run_generate.py for a fresh pull)
+Python,3.13.5
+numpy,2.5.5
+flip_evaluator (FLIP library),1.7
+scikit-image,0.26.0
+scipy,1.18.1
+pandas,3.1.1

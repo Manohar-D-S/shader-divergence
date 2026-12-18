@@ -1,0 +1,20 @@
+[
+ {
+  "group": "llama3.1_8b",
+  "id": "ctrl_sdf_04",
+  "t_index": 0,
+  "pair": "A|C-sw"
+ },
+ {
+  "group": "qwen2.5-coder_7b",
+  "id": "plasma_09",
+  "t_index": 2,
+  "pair": "A|C-gpu"
+ },
+ {
+  "group": "qwen2.5-coder_7b",
+  "id": "voronoi_cells_08",
+  "t_index": 2,
+  "pair": "A|C-gpu"
+ }
+]

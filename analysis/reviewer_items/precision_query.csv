@@ -1,0 +1,3 @@
+backend,webgl_renderer,highp_float_rangeMin_rangeMax_precisionBits,highp_int_rangeMin_rangeMax_precisionBits
+C-sw,WebKit WebGL,"[127, 127, 23]","[31, 30, 0]"
+C-gpu,WebKit WebGL,"[127, 127, 23]","[31, 30, 0]"

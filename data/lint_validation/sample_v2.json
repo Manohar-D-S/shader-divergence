@@ -1,0 +1,272 @@
+[
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/llama3.1_8b/ctrl_noise_05.glsl",
+  "line": 30,
+  "context": "cloud = pow(cloud, 2.0); // Soften the FBM output"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/qwen2.5-coder_7b/ctrl_noise_01.glsl",
+  "line": 67,
+  "context": "density = pow(density, CLOUD_SMOOTHNESS);"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/qwen2.5-coder_7b/noise_clouds_12.glsl",
+  "line": 27,
+  "context": "col = pow(col, vec3(1.0 / 2.2));"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/llama3.1_8b/noise_clouds_06.glsl",
+  "line": 14,
+  "context": "float cloudSize = pow(cloudDensity, 2.0) * 0.5 + 0.5;"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/llama3.1_8b/color_grading_10.glsl",
+  "line": 32,
+  "context": "float toneMapped = (value * (1.0 + a * value)) / (1.0 + b * value + c * pow(value, 1.2) + d * pow(value, 1.4) + e * pow(value, 1.6));"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/human/fdsBzs.glsl",
+  "line": 242,
+  "context": "float ao = pow(1. - i/500.,1.);"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/human/WtB3Wt.glsl",
+  "line": 170,
+  "context": "col += 0.2*pow(spe,8.0)*dif*sha;"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/llama3.1_8b/ctrl_plasma_07.glsl",
+  "line": 23,
+  "context": "col += vec3(0.1, 0.2, 0.3) * pow(plasma, 2.0);"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/fdsBzs.glsl",
+  "line": 281,
+  "context": "fragColor.xyz = sqrt(fragColor.xyz/fragColor.w);"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/Xt3SzX.glsl",
+  "line": 141,
+  "context": "col = sqrt( col );"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/7dycDV.glsl",
+  "line": 148,
+  "context": "time *= sqrtG * sqrt(len); // deep water speed"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/sdSSzz.glsl",
+  "line": 216,
+  "context": "const vec3 lcol = 2.0*sqrt(sunCol);"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/lsyfWc.glsl",
+  "line": 98,
+  "context": "h = sqrt(h);"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/stKSzc.glsl",
+  "line": 21,
+  "context": "float w = sqrt(r*r-h*h); // constant for a given shape"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/MtcXRf.glsl",
+  "line": 49,
+  "context": "vec3 e = ra*sqrt( 1.0 - a*a/dot(a,a) );"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/generated/llama3.1_8b/geometric_patterns_15.glsl",
+  "line": 20,
+  "context": "r = sqrt(r);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/stBcW1.glsl",
+  "line": 68,
+  "context": "float t   = acos(p.z/r);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/MlGcDz.glsl",
+  "line": 66,
+  "context": "dot(nor,normalize(cross(b,c))) * acos(dot(b,c)) +"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/fd33zn.glsl",
+  "line": 66,
+  "context": "z = 2.0*sQ*cos(acos(R/(sQ*Q)) / 3.0);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/WdVXRm.glsl",
+  "line": 23,
+  "context": "float phi = acos(p.x);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/MlGcDz.glsl",
+  "line": 67,
+  "context": "dot(nor,normalize(cross(c,a))) * acos(dot(c,a));"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/wtsBzS.glsl",
+  "line": 194,
+  "context": "float v = acos(q/(p*z*2.0))/3.0;"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/fdXXR4.glsl",
+  "line": 61,
+  "context": "float t   = acos(p.z/r);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/MlGcDz.glsl",
+  "line": 65,
+  "context": "float r = dot(nor,normalize(cross(a,b))) * acos(dot(a,b)) +"
+ },
+ {
+  "rule": "UB07_UNINIT_LOCAL",
+  "file": "data/human/fsXcz4.glsl",
+  "line": 312,
+  "context": "color += pow(2.0,-3.0*cos(2.0*3.14159*time))*d*c;"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/Dt2yRV.glsl",
+  "line": 19,
+  "context": "return int(f) % int(pow(10., float(digc)));"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/generated/qwen2.5-coder_7b/geometric_patterns_18.glsl",
+  "line": 21,
+  "context": "if (grid.x + grid.y % 2.0 == 0.0)"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/generated/llama3.1_8b/geometric_patterns_18.glsl",
+  "line": 19,
+  "context": "} else if (tileUV.x % 2.0 == 1.0 && tileUV.y % 2.0 == 0.0) {"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/wdGfzD.glsl",
+  "line": 73,
+  "context": "idx = i % N;"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/generated/llama3.1_8b/geometric_patterns_06.glsl",
+  "line": 9,
+  "context": "if (i.x % 2.0 == 0.0 && i.y % 2.0 == 0.0) {"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/WdyXRD.glsl",
+  "line": 158,
+  "context": "int k = i % 3;"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/generated/llama3.1_8b/geometric_patterns_18.glsl",
+  "line": 17,
+  "context": "} else if (tileUV.x % 2.0 == 0.0 && tileUV.y % 2.0 == 1.0) {"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/generated/llama3.1_8b/geometric_patterns_06.glsl",
+  "line": 11,
+  "context": "} else if (i.x % 2.0 == 0.0) {"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/sdBSWc.glsl",
+  "line": 156,
+  "context": "int n = z.x+z.y*11111;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/WsV3zz.glsl",
+  "line": 28,
+  "context": "n = n * (n * n * 15731 + 789221) + 1376312589;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/sdBSWc.glsl",
+  "line": 158,
+  "context": "return (n*(n*n*15731+789221)+1376312589)>>16;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/3d2GRh.glsl",
+  "line": 12,
+  "context": "n = n * (n * n * 15731 + 789221) + 1376312589;"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/wtVyDz.glsl",
+  "line": 81,
+  "context": "col = mix(col,vec3(1.0,1.0,1.0),smoothstep(0.005,0.001,sdSegment( p, v1, ce )));"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/NtKBWh.glsl",
+  "line": 87,
+  "context": "return tanh_approx(smoothstep(0.0, -0.1,d)*exp(8.0*-d));"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/Dt3SDH.glsl",
+  "line": 116,
+  "context": "col = mix( col, vec3(0.0,0.7,1.2), smoothstep(1.0,0.7,dr.y)*(1.0-smoothstep(0.0,0.01,dr.x)) );"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/sl3XRn.glsl",
+  "line": 73,
+  "context": "col = mix(col, vec3(0.2,0.5,1.0), smoothstep(0.01,0.0,d) );"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/wtVyDz.glsl",
+  "line": 80,
+  "context": "col = mix(col,vec3(1.0,1.0,1.0),smoothstep(0.005,0.001,sdSegment( p, v0, ce )));"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/ttcXWX.glsl",
+  "line": 60,
+  "context": "col *= 0.9 + 0.2*smoothstep(0.26,0.24,abs(fract(0.5*d/band+0.25)-0.5));"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/wtVyDz.glsl",
+  "line": 82,
+  "context": "col = mix(col,vec3(1.0,1.0,1.0),smoothstep(0.005,0.001,sdSegment( p, v2, ce )));"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/Wt2GRh.glsl",
+  "line": 22,
+  "context": "return smoothstep(.01, .0, d);"
+ }
+]

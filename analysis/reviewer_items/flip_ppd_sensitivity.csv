@@ -1,0 +1,4 @@
+ppd,llm_divergence_rate,n,qwen_divergence_rate,n_qwen,llama_divergence_rate,n_llama,human_divergence_rate,n_human
+40,0.1477,298,0.2483,149,0.047,149,0.2783,115
+67,0.1477,298,0.2483,149,0.047,149,0.287,115
+100,0.1477,298,0.2483,149,0.047,149,0.2783,115

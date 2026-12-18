@@ -1,0 +1,19 @@
+{
+ "source": "https://huggingface.co/datasets/Vipitis/Shadereval-experiments-dev/resolve/main/data/test-00000-of-00001.parquet",
+ "n_raw": 467,
+ "n_safe_id": 467,
+ "n_unique_id": 204,
+ "rejects": {
+  "uses_iMouse": 72,
+  "uses_iChannel": 2
+ },
+ "n_in_scope": 130,
+ "n_sampled": 130,
+ "licenses": {
+  "mit": 91,
+  "cc0-1.0": 33,
+  "cc-by-4.0": 4,
+  "libpng": 1,
+  "cc-by-3.0": 1
+ }
+}

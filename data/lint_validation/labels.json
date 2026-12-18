@@ -1,0 +1,10 @@
+{"criteria": "TP = undefined input plausibly reachable at runtime given visible context; FP = context makes it safe or pattern is not UB per spec",
+ "v1_seed": 1234, "v2_seed": 1235,
+ "tp_total": {"UB01_POW_NEG_BASE": [5, 13], "UB02_NORMALIZE_ZERO": [4, 5], "UB03_DIV_BY_VAR": [4, 5],
+              "UB04_DOMAIN_SQRT_LOG": [3, 13], "UB05_DOMAIN_ACOS_ASIN": [8, 8], "UB06_ATAN_ZERO": [4, 5],
+              "UB07_UNINIT_LOCAL": [0, 1], "UB08_MOD_NEG": [1, 8], "UB09_ARRAY_OOB": [5, 5],
+              "UB10_INT_OVERFLOW_HASH": [4, 4], "UB11_NONCONST_LOOP": [5, 5], "UB12_SMOOTHSTEP_EDGES": [13, 13]},
+ "note": "UB05/07/08/10 counts are v2 only (rules changed after v1). UB01/04/12 pool v1+v2 (unchanged rules). Others v1 only.",
+ "primary_rules": ["UB02_NORMALIZE_ZERO", "UB03_DIV_BY_VAR", "UB05_DOMAIN_ACOS_ASIN", "UB06_ATAN_ZERO",
+                   "UB09_ARRAY_OOB", "UB10_INT_OVERFLOW_HASH", "UB11_NONCONST_LOOP", "UB12_SMOOTHSTEP_EDGES"],
+ "dropped_gate_d": ["UB01_POW_NEG_BASE", "UB04_DOMAIN_SQRT_LOG", "UB07_UNINIT_LOCAL", "UB08_MOD_NEG"]}

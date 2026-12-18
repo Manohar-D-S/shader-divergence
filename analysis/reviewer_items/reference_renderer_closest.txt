@@ -1,0 +1,5 @@
+Closest renderer to float64 reference (by mean abs error, averaged over cases):
+  C-gpu: avg mean_abs_error=9.690e-03
+  A: avg mean_abs_error=2.244e-02
+  C-sw: avg mean_abs_error=1.529e-01
+Closest overall: C-gpu

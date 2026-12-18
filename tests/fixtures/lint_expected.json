@@ -1,0 +1,164 @@
+{
+ "reviewed": "2026-11-30, each flag checked against its rule definition by the main model",
+ "seed": 1236,
+ "shaders": [
+  {
+   "file": "qwen2.5-coder_7b__ctrl_sdf_09.glsl",
+   "expected": [
+    [
+     "UB02_NORMALIZE_ZERO",
+     20
+    ],
+    [
+     "UB03_DIV_BY_VAR",
+     23
+    ],
+    [
+     "UB02_NORMALIZE_ZERO",
+     56
+    ],
+    [
+     "UB03_DIV_BY_VAR",
+     66
+    ]
+   ],
+   "known_issue": "UB02 at line 20 is a user function DEFINITION 'vec3 normalize(vec3 v)', not a call (frozen-linter bug, see DECISIONS.md)"
+  },
+  {
+   "file": "qwen2.5-coder_7b__ctrl_noise_00.glsl",
+   "expected": []
+  },
+  {
+   "file": "qwen2.5-coder_7b__sdf_raymarching_06.glsl",
+   "expected": [
+    [
+     "UB02_NORMALIZE_ZERO",
+     16
+    ],
+    [
+     "UB02_NORMALIZE_ZERO",
+     17
+    ],
+    [
+     "UB02_NORMALIZE_ZERO",
+     42
+    ]
+   ]
+  },
+  {
+   "file": "qwen2.5-coder_7b__noise_clouds_08.glsl",
+   "expected": []
+  },
+  {
+   "file": "qwen2.5-coder_7b__tunnel_warp_14.glsl",
+   "expected": [
+    [
+     "UB06_ATAN_ZERO",
+     10
+    ]
+   ]
+  },
+  {
+   "file": "qwen2.5-coder_7b__tunnel_warp_03.glsl",
+   "expected": [
+    [
+     "UB06_ATAN_ZERO",
+     14
+    ]
+   ]
+  },
+  {
+   "file": "qwen2.5-coder_7b__water_ripples_13.glsl",
+   "expected": []
+  },
+  {
+   "file": "llama3.1_8b__plasma_08.glsl",
+   "expected": []
+  },
+  {
+   "file": "qwen2.5-coder_7b__ctrl_sdf_00.glsl",
+   "expected": [
+    [
+     "UB11_NONCONST_LOOP",
+     21
+    ],
+    [
+     "UB02_NORMALIZE_ZERO",
+     37
+    ],
+    [
+     "UB02_NORMALIZE_ZERO",
+     56
+    ]
+   ]
+  },
+  {
+   "file": "llama3.1_8b__tunnel_warp_04.glsl",
+   "expected": []
+  },
+  {
+   "file": "llama3.1_8b__fire_smoke_07.glsl",
+   "expected": []
+  },
+  {
+   "file": "qwen2.5-coder_7b__water_ripples_07.glsl",
+   "expected": []
+  },
+  {
+   "file": "qwen2.5-coder_7b__fire_smoke_03.glsl",
+   "expected": [
+    [
+     "UB01_POW_NEG_BASE",
+     22
+    ]
+   ]
+  },
+  {
+   "file": "qwen2.5-coder_7b__voronoi_cells_04.glsl",
+   "expected": []
+  },
+  {
+   "file": "llama3.1_8b__water_ripples_01.glsl",
+   "expected": [
+    [
+     "UB02_NORMALIZE_ZERO",
+     10
+    ]
+   ]
+  },
+  {
+   "file": "qwen2.5-coder_7b__fractals_05.glsl",
+   "expected": [
+    [
+     "UB11_NONCONST_LOOP",
+     24
+    ],
+    [
+     "UB03_DIV_BY_VAR",
+     34
+    ]
+   ]
+  },
+  {
+   "file": "llama3.1_8b__sdf_raymarching_09.glsl",
+   "expected": [
+    [
+     "UB03_DIV_BY_VAR",
+     39
+    ]
+   ]
+  },
+  {
+   "file": "llama3.1_8b__color_grading_11.glsl",
+   "expected": []
+  },
+  {
+   "file": "llama3.1_8b__geometric_patterns_10.glsl",
+   "expected": []
+  },
+  {
+   "file": "llama3.1_8b__ctrl_noise_03.glsl",
+   "expected": []
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+  "idiom": {
+    "div_rate_idiom": 0.818182,
+    "div_rate_nonidiom": 0.065789,
+    "idiom_usage_rate": 0.067485,
+    "n_idiom": 22,
+    "n_nonidiom": 304,
+    "odds_ratio": 63.9,
+    "or_ci": [
+      19.743581,
+      206.812029
+    ],
+    "p": 1.1362515761262048e-15,
+    "test": "fisher"
+  },
+  "label": "holdout_replication",
+  "linter_cv_auc": {
+    "fold_aucs": [
+      0.520474,
+      0.62931,
+      0.633005,
+      0.5625,
+      0.513158
+    ],
+    "mean_auc": 0.571689
+  },
+  "llm_divergence_rate": {
+    "ci": [
+      0.082822,
+      0.150307
+    ],
+    "n": 326,
+    "rate": 0.116564
+  },
+  "n_scope": {
+    "all_failed": 90,
+    "ci": [
+      0.082822,
+      0.150307
+    ],
+    "compile_mismatch": 25,
+    "n_diverged": 38,
+    "n_total": 441,
+    "n_valid": 326,
+    "nondeterministic": 0,
+    "rate": 0.116564
+  },
+  "note": "LLM-only replication on a fresh, non-overlapping held-out prompt set (tag holdout-v1); not a primary result. No human corpus was re-rendered.",
+  "per_model_rate": {
+    "llama3.1_8b": {
+      "ci": [
+        0.036585,
+        0.115854
+      ],
+      "n_diverged": 12,
+      "n_total": 224,
+      "n_valid": 164,
+      "rate": 0.073171
+    },
+    "qwen2.5-coder_7b": {
+      "ci": [
+        0.104938,
+        0.222222
+      ],
+      "n_diverged": 26,
+      "n_total": 217,
+      "n_valid": 162,
+      "rate": 0.160494
+    }
+  },
+  "seed": 4321,
+  "temperature": 0.2,
+  "ub_flag_divergence": {
+    "div_rate_flagged": 0.134021,
+    "div_rate_unflagged": 0.10917,
+    "flagged_vs_unflagged_diff": 0.02485,
+    "flagged_vs_unflagged_p": 0.5720321550203783,
+    "flagged_vs_unflagged_test": "fisher",
+    "n_flagged": 97,
+    "n_unflagged": 229
+  }
+}

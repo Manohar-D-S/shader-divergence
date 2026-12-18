@@ -1,0 +1,10 @@
+{
+ "absfix": {
+  "diverged": false,
+  "max_flip": 0.008201
+ },
+ "orig": {
+  "diverged": true,
+  "max_flip": 0.829725
+ }
+}

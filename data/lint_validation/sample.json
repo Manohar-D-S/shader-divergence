@@ -1,0 +1,422 @@
+[
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/generated/qwen2.5-coder_7b/fractals_18.glsl",
+  "line": 49,
+  "snippet": "pow ( color , 1.0 + sin ( time ) * 0.5 )",
+  "context": "color = pow(color, 1.0 + sin(time) * 0.5);"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/human/NstSDn.glsl",
+  "line": 97,
+  "snippet": "pow ( 19.0 * q . x * q . y * ( 1.0 - q . x ) * ( 1.0 - q . y ) , 0.7 )",
+  "context": "col*= 0.5+0.5*pow(19.0*q.x*q.y*(1.0-q.x)*(1.0-q.y),0.7);"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/human/7sSfRG.glsl",
+  "line": 189,
+  "snippet": "pow ( ref1 , spes )",
+  "context": "col += pow(ref1, spes)*lcol1;"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/human/3tj3DW.glsl",
+  "line": 132,
+  "snippet": "pow ( 1.0 + dot ( nor , rd ) , 3.0 )",
+  "context": "float w = pow(1.0+dot(nor,rd),3.0);"
+ },
+ {
+  "rule": "UB01_POW_NEG_BASE",
+  "file": "data/human/7sdXz7.glsl",
+  "line": 68,
+  "snippet": "pow ( 19.0 * q . x * q . y * ( 1.0 - q . x ) * ( 1.0 - q . y ) , 0.7 )",
+  "context": "col*= 0.5+0.5*pow(19.0*q.x*q.y*(1.0-q.x)*(1.0-q.y),0.7);"
+ },
+ {
+  "rule": "UB02_NORMALIZE_ZERO",
+  "file": "data/human/WslGz4.glsl",
+  "line": 190,
+  "snippet": "normalize ( cross ( v7 , v3 ) )",
+  "context": "float k37 = dot( n, normalize( cross(v7,v3)) ) * acos( clamp(dot(v3,v7),-1.0,1.0) );"
+ },
+ {
+  "rule": "UB02_NORMALIZE_ZERO",
+  "file": "data/human/4d33z4.glsl",
+  "line": 416,
+  "snippet": "normalize ( cross ( ww , vec3 ( sin ( roll ) , cos ( roll ) , 0.0 ) ) )",
+  "context": "vec3 uu = normalize( cross(ww,vec3(sin(roll),cos(roll),0.0) ) );"
+ },
+ {
+  "rule": "UB02_NORMALIZE_ZERO",
+  "file": "data/human/XttSz2.glsl",
+  "line": 187,
+  "snippet": "normalize ( ta - ro )",
+  "context": "vec3  cw = normalize( ta-ro );"
+ },
+ {
+  "rule": "UB02_NORMALIZE_ZERO",
+  "file": "data/generated/qwen2.5-coder_7b/sdf_raymarching_05.glsl",
+  "line": 30,
+  "snippet": "normalize ( vec3 ( p . x , p . y , p . z ) )",
+  "context": "vec3 normal = normalize(vec3(p.x, p.y, p.z));"
+ },
+ {
+  "rule": "UB02_NORMALIZE_ZERO",
+  "file": "data/human/7sSfRG.glsl",
+  "line": 269,
+  "snippet": "normalize ( dro )",
+  "context": "vec3 ww = normalize(dro);"
+ },
+ {
+  "rule": "UB03_DIV_BY_VAR",
+  "file": "data/human/7sSfRG.glsl",
+  "line": 223,
+  "snippet": "z ) / rd . z",
+  "context": "float pd = (pz - ro.z)/rd.z;"
+ },
+ {
+  "rule": "UB03_DIV_BY_VAR",
+  "file": "data/human/sdSSzz.glsl",
+  "line": 162,
+  "snippet": "x ) / ( tminmax . y - tminmax . x )",
+  "context": "float td = (t - tminmax.x)/(tminmax.y - tminmax.x);"
+ },
+ {
+  "rule": "UB03_DIV_BY_VAR",
+  "file": "data/human/ftXXWX.glsl",
+  "line": 204,
+  "snippet": "( 3.0 / ll21",
+  "context": "float spe1  = pow(max(dot(reflect(ld1, nor), rd), 0.), 100.)*tanh_approx(3.0/ll21);"
+ },
+ {
+  "rule": "UB03_DIV_BY_VAR",
+  "file": "data/human/3lcfR8.glsl",
+  "line": 108,
+  "snippet": "- f2 / ab . y",
+  "context": "float foc = -f2/ab.y;"
+ },
+ {
+  "rule": "UB03_DIV_BY_VAR",
+  "file": "data/human/3s2SRV.glsl",
+  "line": 92,
+  "snippet": "ba ) / r",
+  "context": "return (pa - h*ba)/r;"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/3lsGD4.glsl",
+  "line": 54,
+  "snippet": "sqrt ( 0.5 * ( ar / ai + sqrt ( 1.0 + ( ar * ar ) / ( ai * ai ) ) ) )",
+  "context": "float w = (dot(z, z) == 0.0) ? 0.0 : ( (ar >= ai) ? (sqrt(ar) * sqrt(0.5 * (1.0 + sqrt(1.0 + (ai * ai)/(ar * ar))))) : (sqrt(ai) * sqrt(0.5 * (ar/ai + sqrt(1.0 "
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/MtcXRf.glsl",
+  "line": 49,
+  "snippet": "sqrt ( 1.0 - a * a / dot ( a , a ) )",
+  "context": "vec3 e = ra*sqrt( 1.0 - a*a/dot(a,a) );"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/tsSXzK.glsl",
+  "line": 118,
+  "snippet": "sqrt ( col )",
+  "context": "col = sqrt( col );"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/tdKSRR.glsl",
+  "line": 103,
+  "snippet": "sqrt ( h )",
+  "context": "return -b - sqrt( h );"
+ },
+ {
+  "rule": "UB04_DOMAIN_SQRT_LOG",
+  "file": "data/human/DdlyRr.glsl",
+  "line": 50,
+  "snippet": "sqrt ( s )",
+  "context": "return smoothstep(0.0, 0.002, sqrt(s) - sqrt(dot(c, c))) * -1.0;"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/fdsBzs.glsl",
+  "line": 184,
+  "snippet": "acos ( - 1. )",
+  "context": "const float PI = acos(-1.);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/fdXXR4.glsl",
+  "line": 61,
+  "snippet": "acos ( p . z / r )",
+  "context": "float t   = acos(p.z/r);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/wtsBzS.glsl",
+  "line": 194,
+  "snippet": "acos ( q / ( p * z * 2.0 ) )",
+  "context": "float v = acos(q/(p*z*2.0))/3.0;"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/fd33zn.glsl",
+  "line": 66,
+  "snippet": "acos ( R / ( sQ * Q ) )",
+  "context": "z = 2.0*sQ*cos(acos(R/(sQ*Q)) / 3.0);"
+ },
+ {
+  "rule": "UB05_DOMAIN_ACOS_ASIN",
+  "file": "data/human/MlGcDz.glsl",
+  "line": 67,
+  "snippet": "acos ( dot ( c , a ) )",
+  "context": "dot(nor,normalize(cross(c,a))) * acos(dot(c,a));"
+ },
+ {
+  "rule": "UB06_ATAN_ZERO",
+  "file": "data/human/ml2cWc.glsl",
+  "line": 234,
+  "snippet": "atan ( q . y , q . x )",
+  "context": "col = pattern( vec2(12.0,64.0)*vec2(atan(q.y,q.x),q.z) ); // Apply texture pattern."
+ },
+ {
+  "rule": "UB06_ATAN_ZERO",
+  "file": "data/human/3ttSWX.glsl",
+  "line": 39,
+  "snippet": "atan ( dot ( pa , ba ) , cro ( pa , ba ) )",
+  "context": "l = (r+ra)*atan(dot(pa,ba),cro(pa,ba));"
+ },
+ {
+  "rule": "UB06_ATAN_ZERO",
+  "file": "data/generated/qwen2.5-coder_7b/sdf_raymarching_10.glsl",
+  "line": 47,
+  "snippet": "atan ( p . x , p . z )",
+  "context": "float d = length(p.xz) - torusRadius - tubeRadius * cos(atan(p.x, p.z));"
+ },
+ {
+  "rule": "UB06_ATAN_ZERO",
+  "file": "data/generated/qwen2.5-coder_7b/plasma_06.glsl",
+  "line": 15,
+  "snippet": "atan ( uv . y , uv . x )",
+  "context": "float angle = atan(uv.y, uv.x);"
+ },
+ {
+  "rule": "UB06_ATAN_ZERO",
+  "file": "data/generated/qwen2.5-coder_7b/tunnel_warp_05.glsl",
+  "line": 16,
+  "snippet": "atan ( p . y , p . x )",
+  "context": "float theta = atan(p.y, p.x);"
+ },
+ {
+  "rule": "UB07_UNINIT_LOCAL",
+  "file": "data/human/Dt3SDH.glsl",
+  "line": 104,
+  "snippet": ", p1 , p2",
+  "context": "vec4 p1, p2; intersectCircle( ro, rd, rad, p1, p2 );"
+ },
+ {
+  "rule": "UB07_UNINIT_LOCAL",
+  "file": "data/human/WslGz4.glsl",
+  "line": 301,
+  "snippet": ", tnf , bnor",
+  "context": "if( boxIntersect( ro, rd, txx, txi, box, tnf, bnor, buv, outFaceID) )"
+ },
+ {
+  "rule": "UB07_UNINIT_LOCAL",
+  "file": "data/human/dltcW4.glsl",
+  "line": 111,
+  "snippet": ", minor ) ;",
+  "context": "minor"
+ },
+ {
+  "rule": "UB07_UNINIT_LOCAL",
+  "file": "data/human/Mt3SWX.glsl",
+  "line": 112,
+  "snippet": ", dd ) ;",
+  "context": "vec4 d1 = fbmd( p, dd );"
+ },
+ {
+  "rule": "UB07_UNINIT_LOCAL",
+  "file": "data/human/Dt3SDH.glsl",
+  "line": 102,
+  "snippet": ", rd , iTime",
+  "context": "vec2 ro, rd; get_ray( ro, rd, iTime - 3.0*a );"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/Wl33RN.glsl",
+  "line": 48,
+  "snippet": "mod ( waveID + 1.0 , 2.0 )",
+  "context": "float upperWave = uv.x + ( iTime * speed * (2.0 * step(1.0,mod(waveID + 1.0,2.0)) - 1.));"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/fddfRn.glsl",
+  "line": 68,
+  "snippet": "mod ( uvw - h , r )",
+  "context": "vec3 b = mod(uvw-h,r)-h;"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/sscGz4.glsl",
+  "line": 75,
+  "snippet": "mod ( p + halfsize , size )",
+  "context": "p = mod(p + halfsize, size) - halfsize;"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/fdXXR4.glsl",
+  "line": 55,
+  "snippet": "mod ( p + size * 0.5 , size )",
+  "context": "p = mod(p + size*0.5,size) - size*0.5;"
+ },
+ {
+  "rule": "UB08_MOD_NEG",
+  "file": "data/human/Dt2yRV.glsl",
+  "line": 19,
+  "snippet": "f ) % int (",
+  "context": "return int(f) % int(pow(10., float(digc)));"
+ },
+ {
+  "rule": "UB09_ARRAY_OOB",
+  "file": "data/human/WdBGW1.glsl",
+  "line": 153,
+  "snippet": "vertices [ ( ( f2 * 3 ) - 3 ) + 1 ]",
+  "context": "vec3 v1 = vec3(vertices[(f2*3)-3],vertices[((f2*3)-3)+1],vertices[((f2*3)-3)+2]);"
+ },
+ {
+  "rule": "UB09_ARRAY_OOB",
+  "file": "data/human/WdBGW1.glsl",
+  "line": 202,
+  "snippet": "vertices2 [ ( ( f2 * 3 ) - 3 ) + 2 ]",
+  "context": "vec3 v1 = vec3(vertices2[(f2*3)-3],vertices2[((f2*3)-3)+1],vertices2[((f2*3)-3)+2]);"
+ },
+ {
+  "rule": "UB09_ARRAY_OOB",
+  "file": "data/human/wtsBzS.glsl",
+  "line": 246,
+  "snippet": "dcoords [ c0 ]",
+  "context": "vec2 dp0 = dcoords[c0];"
+ },
+ {
+  "rule": "UB09_ARRAY_OOB",
+  "file": "data/human/WdBGW1.glsl",
+  "line": 152,
+  "snippet": "vertices [ ( f1 * 3 ) - 3 ]",
+  "context": "vec3 v0 = vec3(vertices[(f1*3)-3],vertices[((f1*3)-3)+1],vertices[((f1*3)-3)+2]);"
+ },
+ {
+  "rule": "UB09_ARRAY_OOB",
+  "file": "data/human/WdBGW1.glsl",
+  "line": 198,
+  "snippet": "faces2 [ index + 1 ]",
+  "context": "int f2 = faces2[index+1];"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/slyfDc.glsl",
+  "line": 87,
+  "snippet": "= w * 1664525u +",
+  "context": "w = w * 1664525u + 1013904223u;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/3d2GRh.glsl",
+  "line": 12,
+  "snippet": "* n * 15731 +",
+  "context": "n = n * (n * n * 15731 + 789221) + 1376312589;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/sdBSWc.glsl",
+  "line": 156,
+  "snippet": ". y * 11111 ;",
+  "context": "int n = z.x+z.y*11111;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/WsV3zz.glsl",
+  "line": 28,
+  "snippet": "* n * 15731 +",
+  "context": "n = n * (n * n * 15731 + 789221) + 1376312589;"
+ },
+ {
+  "rule": "UB10_INT_OVERFLOW_HASH",
+  "file": "data/human/slyfDc.glsl",
+  "line": 44,
+  "snippet": "= y * 1664525u +",
+  "context": "y = y * 1664525u + 1013904223u;"
+ },
+ {
+  "rule": "UB11_NONCONST_LOOP",
+  "file": "data/human/WdBGW1.glsl",
+  "line": 147,
+  "snippet": "for ( int i = 0 ; i < numFaces / 3 ; i ++ )",
+  "context": "for(int i = 0; i<numFaces/3; i++){"
+ },
+ {
+  "rule": "UB11_NONCONST_LOOP",
+  "file": "data/generated/qwen2.5-coder_7b/noise_clouds_01.glsl",
+  "line": 26,
+  "snippet": "for ( int i = 0 ; i < octaves ; i ++ )",
+  "context": "for (int i = 0; i < octaves; i++) {"
+ },
+ {
+  "rule": "UB11_NONCONST_LOOP",
+  "file": "data/generated/qwen2.5-coder_7b/fractals_10.glsl",
+  "line": 13,
+  "snippet": "for ( iterations = 0.0 ; iterations < maxIterations ; iterations ++ )",
+  "context": "for (iterations = 0.0; iterations < maxIterations; iterations++) {"
+ },
+ {
+  "rule": "UB11_NONCONST_LOOP",
+  "file": "data/human/WdBGW1.glsl",
+  "line": 196,
+  "snippet": "for ( int i = 0 ; i < numFaces2 / 3 ; i ++ )",
+  "context": "for(int i = 0; i<numFaces2/3; i++){"
+ },
+ {
+  "rule": "UB11_NONCONST_LOOP",
+  "file": "data/human/MldfWn.glsl",
+  "line": 106,
+  "snippet": "for ( int i = 0 ; i < 64 && t < tmax ; i ++ )",
+  "context": "for( int i=0; i<64 && t<tmax; i++ )"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/7sXfDH.glsl",
+  "line": 188,
+  "snippet": "smoothstep ( 0.9 , 0.4 , t / MAX_RAY_LENGTH )",
+  "context": "float fo  = smoothstep(0.9, 0.4, t/MAX_RAY_LENGTH);"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/Wl33RN.glsl",
+  "line": 93,
+  "snippet": "smoothstep ( 1.0 , 0.6 , 1.0 - colorID )",
+  "context": "col *= smoothstep(1.0, 0.6, 1.0 - colorID);"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/stBcW1.glsl",
+  "line": 284,
+  "snippet": "smoothstep ( 30.0 , 26.0 , TIME )",
+  "context": "col *= smoothstep(0.0, 4.0, TIME)*smoothstep(30.0, 26.0, TIME);"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/Dt3SDH.glsl",
+  "line": 116,
+  "snippet": "smoothstep ( 1.0 , 0.7 , dr . y )",
+  "context": "col = mix( col, vec3(0.0,0.7,1.2), smoothstep(1.0,0.7,dr.y)*(1.0-smoothstep(0.0,0.01,dr.x)) );"
+ },
+ {
+  "rule": "UB12_SMOOTHSTEP_EDGES",
+  "file": "data/human/ttcXWX.glsl",
+  "line": 61,
+  "snippet": "smoothstep ( 0.004 , 0.002 , abs ( d ) )",
+  "context": "col += smoothstep(0.004, 0.002, abs(d));"
+ }
+]
