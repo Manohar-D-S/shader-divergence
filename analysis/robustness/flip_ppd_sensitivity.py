@@ -7,7 +7,7 @@ with inputsRGB=True (default) and an empty parameters dict, which the
 flip_evaluator library resolves to ppd=67 (see its own docstring). No
 viewing-distance/monitor-width ("vc") override is set anywhere in this repo.
 
-This script does NOT change that primary definition (frozen in docs/PREREG.md).
+This script does NOT change that primary definition (frozen in docs/ANALYSIS_PLAN.md).
 It only recomputes FLIP on the already-cached rendered frames at ppd=40, 67 and
 100, to see how much the paper's headline divergence rate would move if a
 different (but still plausible) viewing-condition assumption had been used.

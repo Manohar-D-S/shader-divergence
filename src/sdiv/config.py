@@ -19,7 +19,7 @@ SIZE = (256, 256)
 TIMES = (0.5, 2.0, 5.0)
 RENDER_TIMEOUT_S = 20
 
-# Divergence definition (frozen in docs/PREREG.md at WP8)
+# Divergence definition (frozen in docs/ANALYSIS_PLAN.md at WP8)
 FLIP_THRESHOLD = 0.02
 PIXEL_THRESHOLD = 8 / 255
 PIXEL_FRACTION_THRESHOLD = 0.01

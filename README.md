@@ -4,18 +4,18 @@ Do LLM-generated GLSL fragment shaders render differently on different renderers
 a static undefined-behaviour (UB) linter tell which ones will?
 
 **Headline:** 15.4% of LLM shaders that compile on all three renderers diverge (95% CI 11.4-19.5%):
-qwen 26.2%, llama 4.7%, human 29.6%. A pre-registered 8-rule UB linter does **not** predict divergence
+qwen 26.2%, llama 4.7%, human 29.6%. A pre-specified 8-rule UB linter does **not** predict divergence
 (CV AUC 0.58), and linter-guided repair does not reduce it. Post hoc, the `fract(sin(x)*43758.5453)` hash
 idiom is strongly associated with divergence in LLM shaders (26 users, 96.2% diverge, vs 7.7% of the other
 272), but explains only 53.8% of all diverging shaders. A 230-prompt held-out replication (prompt set frozen before generation)
 reproduces the main findings. All numbers come from `paper/numbers.json` and `analysis/robustness/`.
 
 > **Provenance.** This repository is a single-commit snapshot of a private development history, so it cannot by
-> itself timestamp the pre-registration. In that private history the analysis plans carry git tags, and the
-> dates are: `prereg-v1` / `docs/PREREG.md`, 2026-11-30, committed after the LLM shaders were generated
+> itself timestamp the analysis plan. In that private history the analysis plans carry git tags, and the
+> dates are: `prereg-v1` / `docs/ANALYSIS_PLAN.md`, 2026-11-30, committed after the LLM shaders were generated
 > (2026-11-29) and a pilot render but before the full render-and-analysis run; `prereg-v2` /
-> `docs/PREREG_v2.md`, 2026-12-14, before any H1 rendering; `holdout-v1`, 2026-12-17, before held-out generation.
-> Those tags and the history are held by the authors and are not reproduced here. Comments such as "frozen at
+> `docs/ANALYSIS_PLAN_v2.md`, 2026-12-14, before any H1 rendering; `holdout-v1`, 2026-12-17, before held-out generation.
+> Those tags and the history are held by the authors and are not reproduced here. The analysis-plan files were named `PREREG*.md` in that history, and their headings keep that original wording. Comments such as "frozen at
 > prereg-v2" in the code refer to those tags.
 
 ## Layout
@@ -29,7 +29,7 @@ reproduces the main findings. All numbers come from `paper/numbers.json` and `an
 | `data/` | prompts, LLM cache, generated and human shaders, results (frames are regenerated) |
 | `paper/` | `numbers.json`: the frozen results file every number is read from |
 | `analysis/robustness/` | post-hoc checks: software versions, FLIP PPD sensitivity, float64 reference renderer, per-model idiom rates, prompt-clustered bootstrap, precision query, held-out replication |
-| `docs/` | `PREREG.md` / `PREREG_v2.md` (analysis plans, frozen before the corresponding runs; see Provenance) |
+| `docs/` | `ANALYSIS_PLAN.md` / `ANALYSIS_PLAN_v2.md` (analysis plans, frozen before the corresponding runs; see Provenance) |
 
 ## Reproduce
 
