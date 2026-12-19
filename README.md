@@ -11,10 +11,12 @@ idiom is strongly associated with divergence in LLM shaders (26 users, 96.2% div
 reproduces the main findings. All numbers come from `paper/numbers.json` and `analysis/robustness/`.
 
 > **Provenance.** This repository is a single-commit snapshot of a private development history, so it cannot by
-> itself timestamp the pre-registration. In that private history the analysis plans (`docs/PREREG.md`, frozen
-> 2026-11-30, and `docs/PREREG_v2.md`) and the held-out prompt set carry git tags (`prereg-v1`, `prereg-v2`,
-> `holdout-v1`) created before the corresponding data were collected; those tags and the history are held by the
-> authors and are not reproduced here. Comments such as "frozen at prereg-v2" in the code refer to those tags.
+> itself timestamp the pre-registration. In that private history the analysis plans carry git tags, and the
+> dates are: `prereg-v1` / `docs/PREREG.md`, 2026-11-30, committed after the LLM shaders were generated
+> (2026-11-29) and a pilot render but before the full render-and-analysis run; `prereg-v2` /
+> `docs/PREREG_v2.md`, 2026-12-14, before any H1 rendering; `holdout-v1`, 2026-12-17, before held-out generation.
+> Those tags and the history are held by the authors and are not reproduced here. Comments such as "frozen at
+> prereg-v2" in the code refer to those tags.
 
 ## Layout
 
