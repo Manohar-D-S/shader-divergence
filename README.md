@@ -66,5 +66,7 @@ for the `C-gpu` renderer.
 
 ## Citing and license
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25409748 (v1.0.0; concept DOI for all versions: 10.5281/zenodo.25409747).
+
 Code, prompts and analysis: MIT (`LICENSE`). Third-party material (Shadertoy shaders, IEEE template,
 model outputs) is listed in `NOTICE`. Citation metadata: `CITATION.cff`.

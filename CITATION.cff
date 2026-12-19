@@ -20,6 +20,7 @@ authors:
     affiliation: "R. V. College of Engineering, Bengaluru, India"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25409748"
 date-released: "2026-12-19"
 repository-code: "https://github.com/Manohar-D-S/shader-divergence"
 abstract: "Code, prompts, cached model outputs, human reference shaders, frozen results and post-hoc analyses for measuring whether LLM-generated GLSL fragment shaders render differently across renderers (Intel GL, Chromium/ANGLE on SwiftShader, Chromium/ANGLE on NVIDIA)."
