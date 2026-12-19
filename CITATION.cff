@@ -21,6 +21,7 @@ authors:
   - family-names: "M S"
     given-names: "Srividya"
     affiliation: "R. V. College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0000-0003-0474-8617"
 license: MIT
 version: "1.0.0"
 doi: "10.5281/zenodo.25409748"
@@ -31,5 +32,6 @@ contact:
   - family-names: "M S"
     given-names: "Srividya"
     affiliation: "R. V. College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0000-0003-0474-8617"
     email: "srividyams@rvce.edu.in"
 keywords: [GLSL, shaders, large language models, differential testing, floating point, undefined behaviour]
