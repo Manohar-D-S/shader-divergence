@@ -1,0 +1,45 @@
+{
+  "title": "Silent Divergence: Measuring Cross-Renderer Output Differences in LLM-Generated GLSL Shaders (code and data)",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-19",
+  "description": "Code, prompts, cached model outputs, human reference shaders, frozen results and post-hoc analyses for measuring whether LLM-generated GLSL fragment shaders render differently across renderers (Intel GL, Chromium/ANGLE on SwiftShader, Chromium/ANGLE on NVIDIA).",
+  "creators": [
+    {
+      "name": "D S, Manohar",
+      "affiliation": "R. V. College of Engineering, Bengaluru, India"
+    },
+    {
+      "name": "T, Manoj",
+      "affiliation": "R. V. College of Engineering, Bengaluru, India"
+    },
+    {
+      "name": "Choudhari, Mohammed Muzammil",
+      "affiliation": "R. V. College of Engineering, Bengaluru, India"
+    },
+    {
+      "name": "S, Manjunath",
+      "affiliation": "R. V. College of Engineering, Bengaluru, India"
+    },
+    {
+      "name": "M S, Srividya",
+      "affiliation": "R. V. College of Engineering, Bengaluru, India"
+    }
+  ],
+  "keywords": [
+    "GLSL",
+    "shaders",
+    "large language models",
+    "differential testing",
+    "floating point",
+    "undefined behaviour"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Manohar-D-S/shader-divergence",
+      "scheme": "url"
+    }
+  ]
+}

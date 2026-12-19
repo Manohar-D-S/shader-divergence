@@ -22,7 +22,7 @@ src/sdiv/pipeline.py (pair_table + outcomes), but recomputed at each ppd
 instead of reusing the cached ppd=67 values.
 
 Usage:
-    .venv\\Scripts\\python.exe analysis\\reviewer_items\\flip_ppd_sensitivity.py
+    .venv\\Scripts\\python.exe analysis\\robustness\\flip_ppd_sensitivity.py
 """
 from __future__ import annotations
 

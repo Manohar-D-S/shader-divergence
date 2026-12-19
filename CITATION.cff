@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it using these metadata."
-title: "Silent Divergence: code and data for measuring cross-renderer output differences in LLM-generated GLSL shaders"
+title: "Silent Divergence: Measuring Cross-Renderer Output Differences in LLM-Generated GLSL Shaders (code and data)"
 type: software
 authors:
   - family-names: "D S"
@@ -20,6 +20,12 @@ authors:
     affiliation: "R. V. College of Engineering, Bengaluru, India"
 license: MIT
 version: "1.0.0"
-date-released: "2026-12-18"
-# repository-code: add the GitHub URL here once the repository exists
+date-released: "2026-12-19"
+repository-code: "https://github.com/Manohar-D-S/shader-divergence"
+abstract: "Code, prompts, cached model outputs, human reference shaders, frozen results and post-hoc analyses for measuring whether LLM-generated GLSL fragment shaders render differently across renderers (Intel GL, Chromium/ANGLE on SwiftShader, Chromium/ANGLE on NVIDIA)."
+contact:
+  - family-names: "M S"
+    given-names: "Srividya"
+    affiliation: "R. V. College of Engineering, Bengaluru, India"
+    email: "SrividyaMS@rvce.edu.in"
 keywords: [GLSL, shaders, large language models, differential testing, floating point, undefined behaviour]

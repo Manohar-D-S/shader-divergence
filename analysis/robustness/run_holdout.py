@@ -13,14 +13,14 @@ scripts/run_analysis.py, but entirely on the fresh held-out prompt set
 
 This is a REPLICATION on fresh data, not a new causal test. Whatever it finds -- including
 a null or contradictory result relative to the original run -- is reported as-is in
-analysis/reviewer_items/holdout_results.json, labelled "holdout_replication".
+analysis/robustness/holdout_results.json, labelled "holdout_replication".
 
 No human corpus is regenerated here (the original human corpus is unchanged, data/frames/
 is unchanged, and this script never reads or writes it); the comparison numbers below are
 LLM-only, matching the two models re-generated for this holdout set.
 
 Single entry point, meant to run unattended in the background:
-    .venv/Scripts/python.exe analysis/reviewer_items/run_holdout.py
+    .venv/Scripts/python.exe analysis/robustness/run_holdout.py
 """
 from __future__ import annotations
 

@@ -114,7 +114,7 @@ def near_duplicates(out: pd.DataFrame, threshold: float = 0.8) -> dict:
 
 def complexity_adjusted_model(out: pd.DataFrame) -> dict:
     """Divergence ~ idiom + log(LOC) [+ model, LLM only], to check whether the idiom effect
-    and the LLM/human gap survive adjusting for shader length (reviewer's complexity
+    and the LLM/human gap survive adjusting for shader length (a complexity
     confound). A small logistic fit, not a claim of a validated predictive model - n is small
     for the human arm (115) and this is exploratory, same footing as run_posthoc.py.
     """

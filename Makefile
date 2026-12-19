@@ -1,6 +1,6 @@
 PY ?= .venv/Scripts/python
 
-.PHONY: setup test prompts generate human pilot full analyze repair posthoc sensitivity reviewer_items holdout all
+.PHONY: setup test prompts generate human pilot full analyze repair posthoc sensitivity robustness holdout all
 
 setup:
 	py -3.13 -m venv .venv
@@ -39,18 +39,18 @@ sensitivity:
 
 # Post-hoc checks added after the frozen run. Read-only on frozen results.
 # env_versions.py and precision_query.py read the live machine/GPU, so their CSVs reflect the host.
-reviewer_items:
-	$(PY) analysis/reviewer_items/env_versions.py
-	$(PY) analysis/reviewer_items/flip_ppd_sensitivity.py
-	$(PY) analysis/reviewer_items/reference_renderer.py
-	$(PY) analysis/reviewer_items/reference_renderer_range.py
-	$(PY) analysis/reviewer_items/per_model_idiom.py
-	$(PY) analysis/reviewer_items/cluster_bootstrap.py
-	$(PY) analysis/reviewer_items/precision_query.py
+robustness:
+	$(PY) analysis/robustness/env_versions.py
+	$(PY) analysis/robustness/flip_ppd_sensitivity.py
+	$(PY) analysis/robustness/reference_renderer.py
+	$(PY) analysis/robustness/reference_renderer_range.py
+	$(PY) analysis/robustness/per_model_idiom.py
+	$(PY) analysis/robustness/cluster_bootstrap.py
+	$(PY) analysis/robustness/precision_query.py
 
-# Held-out replication (tag holdout-v1). Uses the committed data/llm_cache_holdout, so no model calls;
+# Held-out replication (prompt set frozen before generation). Uses the committed data/llm_cache_holdout, so no model calls;
 # renders ~650 shaders, so it is NOT part of `all`. Prompts come from make_holdout_prompts.py (already committed).
 holdout:
-	$(PY) analysis/reviewer_items/run_holdout.py
+	$(PY) analysis/robustness/run_holdout.py
 
-all: test prompts generate human pilot full analyze repair posthoc sensitivity analyze reviewer_items
+all: test prompts generate human pilot full analyze repair posthoc sensitivity analyze robustness

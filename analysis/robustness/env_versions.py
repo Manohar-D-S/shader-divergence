@@ -1,7 +1,7 @@
 """Reviewer item 1: software/driver versions for Sec. III's reproducibility note.
 Collects what is queryable programmatically on this Windows machine; anything not
 queryable without touching the live renderer/GPU state is left as an explicit TODO
-rather than guessed. Writes analysis/reviewer_items/env_versions.csv.
+rather than guessed. Writes analysis/robustness/env_versions.csv.
 """
 from __future__ import annotations
 

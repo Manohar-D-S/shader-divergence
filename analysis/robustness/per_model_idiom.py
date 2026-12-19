@@ -3,7 +3,7 @@ llama3.1_8b separately. For each model: (a) the number and rate of valid shaders
 fract(sin(x)*K) idiom (`uses_sin_hash`), with a 95% Clopper-Pearson CI; (b) the divergence
 rate with the idiom vs without it, for that model only, with a Fisher exact test. Post-hoc,
 same footing as review_response.py and make_paper_assets.py. Writes
-analysis/reviewer_items/per_model_idiom.csv.
+analysis/robustness/per_model_idiom.csv.
 """
 from __future__ import annotations
 

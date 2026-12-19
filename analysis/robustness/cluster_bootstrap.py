@@ -34,7 +34,7 @@ uses the full config.BOOTSTRAP_RESAMPLES = 10_000.
 
 Fixed seed throughout: config.SEED = 1234.
 
-Writes analysis/reviewer_items/cluster_bootstrap.csv and analysis/reviewer_items/patch_item6.tex.
+Writes analysis/robustness/cluster_bootstrap.csv and analysis/robustness/patch_item6.tex.
 Does not modify src/sdiv/analysis/divergence.py, src/sdiv/config.py, src/sdiv/idiom.py,
 data/results/outcomes.csv, paper/numbers.json, draft.tex, body.tex, or Makefile.
 """

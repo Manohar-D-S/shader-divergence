@@ -11,7 +11,7 @@ imported or modified) so this script can re-run the same synthetic-sweep render 
 the raw per-backend float32 readback, which sin_error_benchmark.py's own cached JSON
 output does not retain (it only stores pairwise renderer-vs-renderer diffs).
 
-Writes analysis/reviewer_items/reference_renderer.csv and prints the closest renderer.
+Writes analysis/robustness/reference_renderer.csv and prints the closest renderer.
 Does not touch scripts/sin_error_benchmark.py, data/results/sin_error_benchmark.json,
 paper/numbers.json, draft.tex, body.tex, or Makefile.
 """

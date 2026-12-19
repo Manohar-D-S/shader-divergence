@@ -7,13 +7,14 @@ a static undefined-behaviour (UB) linter tell which ones will?
 qwen 26.2%, llama 4.7%, human 29.6%. A pre-registered 8-rule UB linter does **not** predict divergence
 (CV AUC 0.58), and linter-guided repair does not reduce it. Post hoc, the `fract(sin(x)*43758.5453)` hash
 idiom is strongly associated with divergence in LLM shaders (26 users, 96.2% diverge, vs 7.7% of the other
-272), but explains only 53.8% of all diverging shaders. A 230-prompt held-out replication (tag `holdout-v1`)
-reproduces the main findings. All numbers come from `paper/numbers.json` and `analysis/reviewer_items/`.
+272), but explains only 53.8% of all diverging shaders. A 230-prompt held-out replication (prompt set frozen before generation)
+reproduces the main findings. All numbers come from `paper/numbers.json` and `analysis/robustness/`.
 
-> **Provenance.** This repository is a clean snapshot of a private development history. The pre-registration
-> documents (`docs/PREREG.md`, `docs/PREREG_v2.md`) and the held-out prompt set were frozen and tagged
-> (`prereg-v1`, `prereg-v2`, `holdout-v1`) in that history before the corresponding data were collected; the tags
-> are not reproduced here.
+> **Provenance.** This repository is a single-commit snapshot of a private development history, so it cannot by
+> itself timestamp the pre-registration. In that private history the analysis plans (`docs/PREREG.md`, frozen
+> 2026-11-30, and `docs/PREREG_v2.md`) and the held-out prompt set carry git tags (`prereg-v1`, `prereg-v2`,
+> `holdout-v1`) created before the corresponding data were collected; those tags and the history are held by the
+> authors and are not reproduced here. Comments such as "frozen at prereg-v2" in the code refer to those tags.
 
 ## Layout
 
@@ -25,8 +26,8 @@ reproduces the main findings. All numbers come from `paper/numbers.json` and `an
 | `scripts/` | `run_generate`, `run_pilot`, `run_full`, `run_analysis`, `run_repair`, `run_posthoc`, `run_sensitivity`, `build_numbers` |
 | `data/` | prompts, LLM cache, generated and human shaders, results (frames are regenerated) |
 | `paper/` | `numbers.json`: the frozen results file every number is read from |
-| `analysis/reviewer_items/` | post-hoc checks: software versions, FLIP PPD sensitivity, float64 reference renderer, per-model idiom rates, prompt-clustered bootstrap, precision query, held-out replication |
-| `docs/` | `PREREG.md` / `PREREG_v2.md` (frozen at tags `prereg-v1` / `prereg-v2`) |
+| `analysis/robustness/` | post-hoc checks: software versions, FLIP PPD sensitivity, float64 reference renderer, per-model idiom rates, prompt-clustered bootstrap, precision query, held-out replication |
+| `docs/` | `PREREG.md` / `PREREG_v2.md` (analysis plans, frozen before the corresponding runs; see Provenance) |
 
 ## Reproduce
 
@@ -38,7 +39,7 @@ $env:OPENBLAS_NUM_THREADS = "1"
 C:\msys64\mingw64\bin\mingw32-make.exe all
 ```
 
-`all` also runs `reviewer_items`. The held-out render is a separate target, `make holdout`. `env_versions.py` and
+`all` also runs `robustness`. The held-out render is a separate target, `make holdout`. `env_versions.py` and
 `precision_query.py` record the host's own drivers, so their CSVs will differ on another machine.
 
 The committed LLM cache means no model calls are needed. Regenerating from scratch needs
@@ -57,7 +58,7 @@ for the `C-gpu` renderer.
 
 ## Rules this repo follows
 
-- Every reported number comes from `paper/numbers.json` or a CSV in `analysis/reviewer_items/`.
+- Every reported number comes from `paper/numbers.json` or a CSV in `analysis/robustness/`.
 - The analysis plan was frozen before the full run. Later analyses are labelled post-hoc.
 - Seeds and thresholds live in `src/sdiv/config.py`.
 
